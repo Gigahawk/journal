@@ -1,6 +1,6 @@
 ---
 created: 2026-10-08T22:58:20-07:00
-modified: 2026-10-15T19:12:45-07:00
+modified: 2026-10-18T12:42:08-07:00
 ---
 
 # 3 rail tables
@@ -21,3 +21,9 @@ About 1.75
 # mac 7ft
 
 1
+
+# Bbk billiards Mr sung
+
+About 3-3.5
+
+3 is more accurate up table away from target pocket
