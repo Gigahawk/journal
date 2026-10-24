@@ -1,6 +1,6 @@
 ---
 created: 2026-10-08T22:58:20-07:00
-modified: 2026-10-18T12:42:08-07:00
+modified: 2026-10-24T16:43:19-07:00
 ---
 
 # 3 rail tables
@@ -27,3 +27,7 @@ About 1.75
 About 3-3.5
 
 3 is more accurate up table away from target pocket
+
+# Ivanhoe 7ft
+
+About 1.5-2
