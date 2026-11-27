@@ -1,33 +1,48 @@
 ---
 created: 2026-10-08T22:58:20-07:00
-modified: 2026-10-24T16:43:19-07:00
+modified: 2026-11-26T18:04:42-07:00
 ---
 
-# 3 rail tables
+# Kick notes
+
+# 3 rail kick
 
 All measurements are corner to number of diamonds away from opposite corner
 
-# Soho 7ft
+## Soho 7ft
 
 About 0.5
 
-#Q1 diamond 
+## Q1 diamond 
 
 About 2
 
 #  Metro diamond 7ft
 About 1.75
 
-# mac 7ft
+## mac 7ft
 
 1
 
-# Bbk billiards Mr sung
+## Bbk billiards Mr sung
 
 About 3-3.5
 
 3 is more accurate up table away from target pocket
 
-# Ivanhoe 7ft
+## Ivanhoe 7ft
 
 About 1.5-2
+
+# 4 rail bank
+
+Nominal is parallel shift across corners
+
+## sneaky 9ft
+
+Spot on the wall across corners
+
+
+## metro 7ft 
+
+Close pocket center to Inside corner of far corner, spot on the wall
