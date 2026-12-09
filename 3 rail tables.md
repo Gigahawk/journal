@@ -1,6 +1,6 @@
 ---
 created: 2026-10-08T22:58:20-07:00
-modified: 2026-11-26T18:04:42-07:00
+modified: 2026-12-08T23:04:08-07:00
 ---
 
 # Kick notes
@@ -46,3 +46,7 @@ Spot on the wall across corners
 ## metro 7ft 
 
 Close pocket center to Inside corner of far corner, spot on the wall
+
+## Soho 7ft
+
+Spot on the wall across corners
