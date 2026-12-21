@@ -1,6 +1,6 @@
 ---
 created: 2023-02-01T18:53:15-08:00
-modified: 2026-12-21T09:16:52-07:00
+modified: 2026-12-21T09:28:55-07:00
 type: Checklist
 ---
 
@@ -10,27 +10,28 @@ type: Checklist
 - [ ] Sunscreen
 - [ ] Boots
 - [ ] Skis/Board
-- [ ] Socks
+- [x] Ski Socks
+- [x] Stuffing socks
 - [ ] Ski pants
 - [ ] Underarmour
 - [ ] Inner jacket
 - [ ] Outer jacket
 - [ ] Water bottle
-- [ ] Beanie
+- [x] Beanie
 - [ ] Wristguards
-- [ ] Gloves
+- [x] Gloves
 - [ ] Poles
 - [ ] Chubby Buttons
-- [ ] Ski mask
+- [x] Ski mask
 - [ ] Neck warmer
-- [ ] Headphones
+- [x] Headphones
 - [ ] Helmet
 - [ ] Goggles
 - [ ] Towel 
 - [ ] Garbage bags
 - [ ] Battery bank
 - [ ] Knee pads
-- [ ] Phone lanyard
+- [x] Phone lanyard
 - [ ] Crash pants (medium) 
 - [ ] Socks to pad out boa in boots
 - [ ] Spare Boa kit
