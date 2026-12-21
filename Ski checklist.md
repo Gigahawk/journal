@@ -1,39 +1,38 @@
 ---
 created: 2023-02-01T18:53:15-08:00
-modified: 2026-12-21T09:28:55-07:00
+modified: 2026-12-21T09:41:45-07:00
 type: Checklist
 ---
 
 # Ski checklist
 
-- [ ] SKI PASS
+- [x] SKI PASS
 - [ ] Sunscreen
 - [ ] Boots
 - [ ] Skis/Board
 - [x] Ski Socks
-- [x] Stuffing socks
-- [ ] Ski pants
-- [ ] Underarmour
-- [ ] Inner jacket
-- [ ] Outer jacket
-- [ ] Water bottle
+- [x] Ski pants
+- [x] Underarmour
+- [x] Inner jacket
+- [x] Outer jacket
+- [x] Water bottle
 - [x] Beanie
 - [ ] Wristguards
 - [x] Gloves
 - [ ] Poles
-- [ ] Chubby Buttons
+- [x] Chubby Buttons
 - [x] Ski mask
-- [ ] Neck warmer
+- [x] Neck warmer
 - [x] Headphones
 - [ ] Helmet
-- [ ] Goggles
-- [ ] Towel 
-- [ ] Garbage bags
+- [x] Goggles
+- [x] Towel 
+- [x] Garbage bags
 - [ ] Battery bank
-- [ ] Knee pads
+- [x] Knee pads
 - [x] Phone lanyard
-- [ ] Crash pants (medium) 
-- [ ] Socks to pad out boa in boots
+- [x] Crash pants (medium) 
+- [x] Socks to pad out boa in boots
 - [ ] Spare Boa kit
 - [ ] Pliers to escape dead Boa
 - [ ] Watch
