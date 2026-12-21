@@ -1,6 +1,6 @@
 ---
 created: 2026-10-08T22:58:20-07:00
-modified: 2026-12-21T11:58:31-07:00
+modified: 2026-12-21T12:13:19-07:00
 ---
 
 # Kick notes
@@ -56,3 +56,5 @@ Spot on the wall across corners
 Nominal is 3 to 3 line
 
 ## metro 7ft
+
+Very unreliable, about 2-3??? Seems to fall apart near the actual line
