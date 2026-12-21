@@ -1,6 +1,6 @@
 ---
 created: 2023-02-01T18:53:15-08:00
-modified: 2026-12-21T09:41:45-07:00
+modified: 2026-12-21T09:53:02-07:00
 type: Checklist
 ---
 
@@ -28,7 +28,7 @@ type: Checklist
 - [x] Goggles
 - [x] Towel 
 - [x] Garbage bags
-- [ ] Battery bank
+- [x] Battery bank
 - [x] Knee pads
 - [x] Phone lanyard
 - [x] Crash pants (medium) 
