@@ -1,6 +1,6 @@
 ---
 created: 2023-02-01T18:53:15-08:00
-modified: 2026-12-21T09:53:02-07:00
+modified: 2026-12-21T20:20:51-07:00
 type: Checklist
 ---
 
@@ -8,7 +8,7 @@ type: Checklist
 
 - [x] SKI PASS
 - [ ] Sunscreen
-- [ ] Boots
+- [x] Boots
 - [ ] Skis/Board
 - [x] Ski Socks
 - [x] Ski pants
@@ -17,14 +17,14 @@ type: Checklist
 - [x] Outer jacket
 - [x] Water bottle
 - [x] Beanie
-- [ ] Wristguards
+- [x] Wristguards
 - [x] Gloves
 - [ ] Poles
 - [x] Chubby Buttons
 - [x] Ski mask
 - [x] Neck warmer
 - [x] Headphones
-- [ ] Helmet
+- [x] Helmet
 - [x] Goggles
 - [x] Towel 
 - [x] Garbage bags
