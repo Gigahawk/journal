@@ -1,6 +1,6 @@
 ---
 created: 2023-02-01T18:53:15-08:00
-modified: 2026-12-21T20:20:51-07:00
+modified: 2026-12-22T08:06:57-07:00
 type: Checklist
 ---
 
@@ -37,3 +37,4 @@ type: Checklist
 - [ ] Pliers to escape dead Boa
 - [ ] Watch
 - [ ] Headlamp
+- [ ] Apply anti fog 
