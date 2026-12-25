@@ -1,6 +1,6 @@
 ---
 created: 2025-02-05T12:53:33-08:00
-modified: 2026-09-25T18:39:18-07:00
+modified: 2026-12-25T12:26:13-07:00
 ---
 
 # Snowboard setup
@@ -25,11 +25,12 @@ Step on Genesis binding (2022?) (2nd gen) Mens small
 [OLD] Step on re:flex binding 2021 (1st gen) Men's Medium
 
 
-Rear foot +6deg, nominal axial position, off centerline heelside
+[Old] Rear foot +6deg, nominal axial position, off centerline heelside
 Front foot +18deg, - 1 axial position, off centerline heelside
 
 CURRENT: +3Deg on both legs, mounting at centerline.
 Works good (+21 front, +12 back) 
+Rear foot nominal axial, front foot 1 position back 
 
 PARK: -3 Dec rear, +9 front? 
 
